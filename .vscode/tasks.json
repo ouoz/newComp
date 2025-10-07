@@ -1,4 +1,5 @@
 {
+<<<<<<< HEAD
 	"version": "2.0.0",
 	"tasks": [
 		{
@@ -33,4 +34,39 @@
 			"group": "build"
 		}
 	]
+=======
+    "version": "2.0.0",
+    "tasks": [
+        {
+            "type": "shell",
+            "label": "C/C++: g++.exe build active file",
+            "command": "g++",
+            "args": [
+                "${file}",
+                "-std=c++17",
+                "-I",
+                ".",
+                "-o",
+                "${fileBasenameNoExtension}",
+                ";",
+                "./${fileBasenameNoExtension}",
+                ";",
+                "./${fileBasenameNoExtension}",
+                ";",
+                "./${fileBasenameNoExtension}",
+                ";",
+                "./${fileBasenameNoExtension}",
+                ";",
+                "./${fileBasenameNoExtension}"
+            ],
+            "options": {
+                "cwd": "${workspaceFolder}"
+            },
+            "problemMatcher": [
+                "$gcc"
+            ],
+            "group": "build"
+        }
+    ]
+>>>>>>> e0d5944adb771e040c975e9840bf01cdb0887321
 }
